@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Page</title>
+
+    <style>
+        body{
+            background-color: #4c66da;
+            display: flex;
+            justify-content: center;
+            align-items:center;
+            height: 700px;
+        }
+
+        form{
+            background-color: white;
+            padding: 30px;
+            border-radius: 5px;
+            width: 450px;
+            height: 450px;
+            font-family:'Times New Roman', Times, serif;
+            font-size:18px;
+            padding : 35px;
+        }
+
+        input{
+           text-align: left;
+           border: 1px solid #ccc;
+           border-radius: 5px;
+           padding: 15px;
+           margin: 5px 0;
+            width: 90%;
+        }
+
+        .button{
+            border-radius: 10px;
+            text-align: center;
+            color:white;
+            background-color: #4c66da;
+            color: white;
+            padding: 15px;
+            height: 50px;
+            width: 100%;
+        }
+
+        h1,h5,p{
+            text-align: center;
+        }
+
+    </style>
+
+</head>
+
+<body>
+    <form>
+        <div>
+            <h1>Welcome Back</h1>
+
+            <h5>Login to your account</h5>
+        </div>    
+
+        <div class="form-group">
+            <label> Email </label><br>
+            <input type = 'email' id = 'emailid' required placeholder="Enter your email"><br><br>
+
+            <label> Password </label><br>
+            <input type = 'password' id = 'passid' required placeholder="Enter your password"><br><br>
+
+            <input type="button" id="btnid" value="Login" class="button">
+
+            <p>already have a account ?
+                <a href="register.html" >Register</a>
+            </p>
+        </div>
+    </form>
+</body>
+</html>

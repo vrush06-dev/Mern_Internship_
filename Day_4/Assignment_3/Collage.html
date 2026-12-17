@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en" style="scroll-behavior: smooth; scroll-padding-top: 70px;">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style2.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <title>Dkte College</title>
+</head>
+<body>
+    <nav class="navbar navbar-expand-sm bg-dark navbar-dark fixed-top">
+        <div class="container-fluid">
+            <a class="navbar-brand d-flex align-items-center" href="#home">
+            <img src="C:\Users\Vrushali\Downloads\logo.png" alt="DKTE Logo" width="35" height="35" class="rounded-circle me-2">
+            DKTE College
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#collapsibleNavbar">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="collapsibleNavbar">
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#home">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#courses">Courses</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#admission">Admission</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div id="home" class="position-relative bg-dark text-white text-center" style="margin-top: 56px;">
+        <img src="C:\Users\Vrushali\Downloads\dkte-college-ichalkaranji.jpg" class="w-100 opacity-50" alt="DKTE College" style="height: 350px; object-fit: cover;">
+        <div class="position-absolute top-50 start-50 translate-middle">
+            <h1 class="fw-bold">Welcome to DKTE College</h1>
+            <p>Build your future with quality education and industry-oriented training.</p>
+        </div>
+    </div>
+
+    <div id="courses" class="container my-5">
+        <div class="text-center mb-5">
+            <h2 class="fw-bold" style="color: #0b3c5d;">Our Courses</h2>
+            <p class="text-muted">Explore our professional training programs and career-oriented courses.</p>
+        </div>
+
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="card h-100 text-center border-0 shadow-sm p-4" style="border-bottom: 1px solid !important;">
+                    <div class="card-body">
+                        <div class="fs-1 mb-3">💻</div>
+                        <h5 class="card-title fw-bold" style="color: #0b3c5d;">Courses</h5>
+                        <p class="card-text text-muted small">
+                            Professional postgraduate degree programs designed to develop advanced IT skills and prepare students for careers in the software industry.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card h-100 text-center border-0 shadow-sm p-4" style="border-bottom: 1px solid !important;">
+                    <div class="card-body">
+                        <div class="fs-1 mb-3">🎓</div>
+                        <h5 class="card-title fw-bold" style="color: #0b3c5d;">Industrial Training</h5>
+                        <p class="card-text text-muted small">
+                            Gain practical industry experience through hands-on projects, technical training and real-world application development.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card h-100 text-center border-0 shadow-sm p-4" style="border-bottom: 1px solid !important;">
+                    <div class="card-body">
+                        <div class="fs-1 mb-3">📚</div>
+                        <h5 class="card-title fw-bold" style="color: #0b3c5d;">Training Sessions</h5>
+                        <p class="card-text text-muted small">
+                            Learn specific technologies and programming skills through short-term, focused training programs designed for professional development.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="admission" class="container my-5">
+        <div class="row justify-content-center">
+            <div class="col-md-6">
+                <div class="card shadow-sm p-4">
+                    <h3 class="text-center mb-1">Admission Enquiry</h3>
+                    <p class="text-center text-muted small mb-4">Fill out the form below to enquire about admissions.</p>
+
+                    <form>
+                        <div class="mb-3">
+                            <label class="form-label">Full Name</label>
+                            <input type="text" class="form-control" placeholder="Enter your full name" required>
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label">Email Address</label>
+                            <input type="email" class="form-control" placeholder="Enter your email" required>
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label">Phone Number</label>
+                            <input type="tel" class="form-control" placeholder="Enter your phone number" required>
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label">Select Course</label>
+                            <select class="form-select" required>
+                                <option value="">-- Select a Course --</option>
+                                <option>Courses</option>
+                                <option>Modular Courses</option>
+                            </select>
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label">Address</label>
+                            <textarea class="form-control" rows="3" placeholder="Enter your address" required></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary w-100">Submit Enquiry</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer id="contact" class="bg-dark text-white text-center py-4">
+        <div class="container">
+            <h5>DKTE INSTITUTE</h5>
+            <p class="mb-1 small">Address: Rajwada,Ichalakaranji, Maharashtra, India</p>
+            <p class="mb-1 small">Email: dkte@ac.in</p>
+            <p class="mb-2 small">Phone: +912024403095</p>
+            <p class="mb-0 text-secondary small">© 2026 DKTE INSTITUTE. All Rights Reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>
