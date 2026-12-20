@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Addmission Page</title>
+</head>
+<body>
+    <div id="admission" class="container my-5">
+    <div class="card p-4 mx-auto" style="max-width: 500px;">
+        <h3 class="text-center">Admission Enquiry</h3>
+        <p class="text-center text-muted mb-4">Fill out the form below to enquire about admissions.</p>
+
+        <form>
+            <div class="mb-3">
+                <label class="form-label">Full Name</label>
+                <input type="text" class="form-control" placeholder="Enter your full name" required>
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">Email Address</label>
+                <input type="email" class="form-control" placeholder="Enter your email" required>
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">Phone Number</label>
+                <input type="tel" class="form-control" placeholder="Enter your phone number" required>
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">Select Course</label>
+                <select class="form-select" required>
+                    <option value="">-- Select a Course --</option>
+                    <option>CDAC Courses</option>
+                    <option>Internship Program</option>
+                    <option>Modular Courses</option>
+                </select>
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">Address</label>
+                <textarea class="form-control" rows="3" placeholder="Enter your address" required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary w-100">Submit Enquiry</button>
+        </form>
+    </div>
+</div>
+</body>
+</html>
