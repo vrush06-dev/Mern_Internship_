@@ -1,54 +1,160 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Courses Page</title>
+  <title>Courses Page</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
 </head>
-<body>
-    <div id="courses" class="container my-5">
-        <div class="text-center mb-5">
-            <h2 class="fw-bold" style="color: #0b3c5d;">Our Courses</h2>
-            <p class="text-muted">Explore our professional training programs and career-oriented courses.</p>
+<body class="bg-light">
+
+  <nav class="navbar navbar-expand-sm bg-dark navbar-dark">
+    <div class="container-fluid">
+      <a class="navbar-brand d-flex align-items-center" href="Dashboard.html">
+        <img src="Logo.png" alt="Logo" width="35" height="35" class="rounded-circle me-2">
+        Sunbeam Infotech
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav me-auto">
+          <li class="nav-item">
+            <a class="nav-link" href="Dashboard.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="About.html">About us</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" href="courses.html">Courses</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="Addmission.html">Admission</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="Contact.html">Contact us</a>
+          </li>
+        </ul>
+
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item">
+            <a class="nav-link" href="Login_page.html">Login</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="register.html">Registration</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <div class="bg-dark text-white text-center py-5">
+    <div class="container">
+      <h1 class="fw-bold">Explore Our Programs</h1>
+      <p class="lead mb-0 opacity-75">
+        Industry-ready C-DAC programs and practical training courses designed to launch your IT career.
+      </p>
+    </div>
+  </div>
+
+    <div class="row g-4">
+
+      <div class="col-md-4">
+        <div class="card h-100 p-4 shadow-sm border-0">
+          <h5 class="fw-bold">Advanced Computing</h5>
+          <p class="text-muted small">
+            Full-stack software development covering Core Java, Web Technologies, Databases, Data Structures, and Operating Systems.
+          </p>
+          <a href="Addmission.html" class="btn btn-outline-dark btn-sm mt-auto">Enquire Now</a>
         </div>
+      </div>
 
-        <div class="row g-4">
-            <div class="col-md-4">
-                <div class="card h-100 text-center border-0 shadow-sm p-4" style="border-bottom: 1px solid !important;">
-                    <div class="card-body">
-                        <div class="fs-1 mb-3">💻</div>
-                        <h5 class="card-title fw-bold" style="color: #0b3c5d;">Courses</h5>
-                        <p class="card-text text-muted small">
-                            Professional postgraduate degree programs designed to develop advanced IT skills and prepare students for careers in the software industry.
-                        </p>
-                    </div>
-                </div>
-            </div>
-
-            <div class="col-md-4">
-                <div class="card h-100 text-center border-0 shadow-sm p-4" style="border-bottom: 1px solid !important;">
-                    <div class="card-body">
-                        <div class="fs-1 mb-3">🎓</div>
-                        <h5 class="card-title fw-bold" style="color: #0b3c5d;">Industrial Training</h5>
-                        <p class="card-text text-muted small">
-                            Gain practical industry experience through hands-on projects, technical training and real-world application development.
-                        </p>
-                    </div>
-                </div>
-            </div>
-
-            <div class="col-md-4">
-                <div class="card h-100 text-center border-0 shadow-sm p-4" style="border-bottom: 1px solid !important;">
-                    <div class="card-body">
-                        <div class="fs-1 mb-3">📚</div>
-                        <h5 class="card-title fw-bold" style="color: #0b3c5d;">Training Sessions</h5>
-                        <p class="card-text text-muted small">
-                            Learn specific technologies and programming skills through short-term, focused training programs designed for professional development.
-                        </p>
-                    </div>
-                </div>
-            </div>
+      <div class="col-md-4">
+        <div class="card h-100 p-4 shadow-sm border-0">
+          <h5 class="fw-bold">Big Data Analytics</h5>
+          <p class="text-muted small">
+            Focused on Python, SQL, Machine Learning, Data Visualization, and big data processing frameworks.
+          </p>
+          <a href="Addmission.html" class="btn btn-outline-dark btn-sm mt-auto">Enquire Now</a>
         </div>
-    </div>    
+      </div>
+
+      <div class="col-md-4">
+        <div class="card h-100 p-4 shadow-sm border-0">
+          <h5 class="fw-bold">Embedded Systems Design</h5>
+          <p class="text-muted small">
+            Covers C/C++, Microcontrollers, Embedded Linux, RTOS, and IoT interfacing with hands-on labs.
+          </p>
+          <a href="Addmission.html" class="btn btn-outline-dark btn-sm mt-auto">Enquire Now</a>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card h-100 p-4 shadow-sm border-0">
+          <h5 class="fw-bold">Mobile Computing</h5>
+          <p class="text-muted small">
+            Build mobile and cross-platform applications with backend APIs, databases, and UI fundamentals.
+          </p>
+          <a href="Addmission.html" class="btn btn-outline-dark btn-sm mt-auto">Enquire Now</a>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card h-100 p-4 shadow-sm border-0">
+          <h5 class="fw-bold">IT Infrastructure &amp; Security</h5>
+          <p class="text-muted small">
+            Training in Linux administration, networking, cloud fundamentals, system security, and DevOps basics.
+          </p>
+          <a href="Addmission.html" class="btn btn-outline-dark btn-sm mt-auto">Enquire Now</a>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card h-100 p-4 shadow-sm border-0">
+          <h5 class="fw-bold">Short-Term &amp; MERN Training</h5>
+          <p class="text-muted small">
+            Practical skill courses and internships in Java, Python, MERN Stack, SQL, and Web Development.
+          </p>
+          <a href="Addmission.html" class="btn btn-outline-dark btn-sm mt-auto">Enquire Now</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="container mb-5">
+    <div class="card p-4 shadow-sm border-0">
+      <h4 class="fw-bold mb-3">Upcoming Schedule Overview</h4>
+      <div class="table-responsive">
+        <table class="table table-bordered">
+          <thead class="table-dark">
+            <tr>
+              <th>Milestone</th>
+              <th>Dates</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>C-CAT Application Window</td>
+              <td>25 November 2026 to 29 December 2026</td>
+            </tr>
+            <tr>
+              <td>C-CAT at Test Centres</td>
+              <td>9 &amp; 10 January 2027</td>
+            </tr>
+            <tr>
+              <td>Next CDAC Batch Commencement</td>
+              <td>25 February 2027</td>
+            </tr>
+          </tbody>
+        </table>
+        
+      </div>
+    </div>
+  </div>
+
 </body>
 </html>
