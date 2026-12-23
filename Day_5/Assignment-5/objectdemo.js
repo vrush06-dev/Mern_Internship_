@@ -46,7 +46,7 @@ const students = [
         marks: 88,
         city: "Pune",
         isActive: true,
-    },
+    }
 ];
 
 console.log(students);

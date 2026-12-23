@@ -55,58 +55,69 @@
   </div>
 
    <script>
-        let count = 0;
-        const inputBox = document.getElementById('inputbox');
-        const decrementBtn = document.getElementById('dec-btn');
-        const incrementBtn = document.getElementById('inc-btn');
-        const resetBtn = document.getElementById('reset-btn');
+    let count = 0;
+    let totalInc = 0;   
+    let totalDec = 0;   
+    let zeroCount = 0;  
 
-        const posVal = document.getElementById('pos-val');
-        const negVal = document.getElementById('neg-val');
-        const zeroVal = document.getElementById('zero-val');
+    const inputBox = document.getElementById('inputbox');
+    const decrementBtn = document.getElementById('dec-btn');
+    const incrementBtn = document.getElementById('inc-btn');
+    const resetBtn = document.getElementById('reset-btn');
 
-        function updateDisplay() {
-            inputBox.value = count;
+    const posVal = document.getElementById('pos-val');
+    const negVal = document.getElementById('neg-val');
+    const zeroVal = document.getElementById('zero-val');
 
-            inputBox.classList.remove('text-success', 'text-danger', 'text-dark');
+    function updateDisplay() {
+        inputBox.value = count;
 
-            posVal.textContent = '';
-            negVal.textContent = '';
-            zeroVal.textContent = '';
-
-            if (count > 0) {
-                inputBox.classList.add('text-success');
-                posVal.textContent = count;
-            } else if (count < 0) {
-                inputBox.classList.add('text-danger');
-                negVal.textContent = count;
-            } else {
-                inputBox.classList.add('text-dark');
-                zeroVal.textContent = count;
-            }
+        inputBox.classList.remove('text-success', 'text-danger', 'text-dark');
+        if (count > 0) {
+            inputBox.classList.add('text-success');
+        } else if (count < 0) {
+            inputBox.classList.add('text-danger');
+        } else {
+            inputBox.classList.add('text-dark');
         }
+        
+        posVal.textContent = totalInc;
+        negVal.textContent = totalDec; 
+        zeroVal.textContent = zeroCount;
+    }
 
-        incrementBtn.addEventListener('click', () => {
-            count++;
-            updateDisplay();
-        });
-
-        decrementBtn.addEventListener('click', () => {
-            count--;
-            updateDisplay();
-        });
-
-        resetBtn.addEventListener('click', () => {
-            count = 0;
-            updateDisplay();
-        });
-
-        inputBox.addEventListener('input', () => {
-            count = parseInt(inputBox.value, 10) || 0;
-            updateDisplay();
-        });
-
+    incrementBtn.addEventListener('click', () => {
+        count++;
+        totalInc++;
         updateDisplay();
-    </script>
+    });
+
+    decrementBtn.addEventListener('click', () => {
+        count--;
+        totalDec++;
+        updateDisplay();
+    });
+
+    resetBtn.addEventListener('click', () => {
+        count = 0;
+        totalInc = 0;
+        totalDec = 0;
+        zeroCount++;
+        updateDisplay();
+    });
+
+    inputBox.addEventListener('input', () => {
+        const nextCount = parseInt(inputBox.value, 10) || 0;
+        const diff = nextCount - count;
+
+        if (diff > 0) totalInc += diff;
+        if (diff < 0) totalDec += Math.abs(diff);
+
+        count = nextCount;
+        updateDisplay();
+    });
+
+    updateDisplay();
+</script>
 </body>
 </html>  
