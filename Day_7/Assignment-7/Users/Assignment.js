@@ -164,16 +164,49 @@ async function createCourse(courseName, description, startDate,endDate, totalPla
 async function updateCourse(courseId, courseName, description,startDate, endDate, totalPlannedHours)
 {
     try{
-        const sql = "UPDATE courses SET course_name = ?, description = ?, start_date = ?, end_date = ?, total_planned_hours = ? status = ? WHERE course_Id = ?"
-        const [rows] = await db.execute(sql,[courseName,description, startDate,endDate,totalPlannedHours])
+        const sql = "UPDATE courses SET course_name = ?, description = ?, start_date = ?, end_date = ?, total_planned_hours = ? WHERE course_Id = ?"
+        const [rows] = await db.execute(sql,[courseName,description, startDate,endDate,totalPlannedHours,courseId])
         console.log(rows.affectedRows)
     }catch(err)
     {
         console.log("ERROR:",err)
     }
 }
-console.log("creating a new course deatials")
-createCourse('IOT','Emerging Devices and Internet to each other','2026-12-14','2027-01-14',70.00,'Active')
+
+// console.log("updating existing course deatials")
+// updateCourse(3,'Mern Stack with Python','Mern,Flask,Express,Node','2026-12-20','2027-01-20',80.00)
+
+async function updateCourseStatus(courseId, status) {
+    try{
+        const sql = "UPDATE courses SET status = ? WHERE course_Id = ?"
+        const [rows] = await db.execute(sql,[status,courseId])
+        console.log(rows.affectedRows) 
+    }catch(err)
+    {
+        console.log(err)
+    }
+}
+
+// console.log("updating existing course status")
+// updateCourseStatus(1,'Completed')
+
+async function deleteCourse(courseId) {
+    try{
+        const sql = "DELETE FROM courses WHERE course_Id = ?"
+        const [rows] = await db.execute(sql,[courseId])
+        console.log(rows.affectedRows)
+    }catch(err){
+        console.log(err)
+    }
+}
+
+console.log("ddeleting existing course ")
+deleteCourse(3)
+
+
+
+
+
 
 
 
